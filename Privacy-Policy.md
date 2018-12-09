@@ -1,0 +1,1 @@
+This App collect NO information and NOT connect to internet.
